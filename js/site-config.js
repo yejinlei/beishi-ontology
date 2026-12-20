@@ -20,13 +20,18 @@ window.SITE = {
     [
       "juan",
       "卷"
+    ],
+    [
+      "zh_extra",
+      "白话附编"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 505 篇目录",
+  "catalogTitle": "共 12 卷 · 白话附编 493 篇",
   "readerTabLabel": "篇",
+  "zhExtra": 493,
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 505,
+  "totalChapters": 12,
   "totalVolumes": 100,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "删并魏齐周隋四书为通史体。",
